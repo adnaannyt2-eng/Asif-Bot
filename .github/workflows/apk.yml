@@ -4,7 +4,7 @@ name: Build APK
 on:
   push:
     paths:
-      - 'AsifBot-android.zip'
+      - 'AsifBot-android-with-logo.zip'
       - '.github/workflows/apk.yml'
   workflow_dispatch:
 
@@ -28,8 +28,7 @@ jobs:
           gradle-version: '8.7'
 
       - name: Extract project
-        run: unzip -q AsifBot-android.zip
-
+        run: unzip -q AsifBot-android-with-logo.zip
       - name: Build APK
         run: gradle -p AsifBot assembleDebug
 
